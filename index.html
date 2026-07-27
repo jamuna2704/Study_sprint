@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>StudySprint</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>StudySprint</h1>
+    <p class="subtitle">Become 1% Better Every Day</p>
+
+    <!-- Productivity Score -->
+
+    <section class="card">
+        <h2>Today's Productivity Score</h2>
+        <h1 id="score">0%</h1>
+
+        <div class="progress-bar">
+            <div id="progress"></div>
+        </div>
+    </section>
+
+
+    <!-- Daily Goals -->
+
+    <section class="card">
+        <h2>Daily Goals</h2>
+
+        <input type="text" id="goalInput" placeholder="Enter your goal">
+
+        <button onclick="addGoal()">Add Goal</button>
+
+        <ul id="goalList"></ul>
+    </section>
+
+
+    <!-- Tasks -->
+
+    <section class="card">
+        <h2>To-Do List</h2>
+
+        <input type="text" id="taskInput" placeholder="Add a task">
+
+        <button onclick="addTask()">Add Task</button>
+
+        <ul id="taskList"></ul>
+    </section>
+
+
+    <!-- Pomodoro Timer -->
+
+    <section class="card">
+
+        <h2>Pomodoro Timer</h2>
+
+        <h1 id="timer">25:00</h1>
+
+        <button onclick="startTimer()">Start</button>
+        <button onclick="pauseTimer()">Pause</button>
+        <button onclick="resetTimer()">Reset</button>
+
+    </section>
+
+
+    <!-- Daily Streak -->
+
+    <section class="card">
+        <h2>Daily Streak</h2>
+        <h1 id="streak">1 Day</h1>
+    </section>
+
+
+    <!-- Weekly Progress -->
+
+    <section class="card">
+
+        <h2>Weekly Progress</h2>
+
+        <p>Monday</p>
+        <div class="week"><div class="fill" style="width:80%"></div></div>
+
+        <p>Tuesday</p>
+        <div class="week"><div class="fill" style="width:60%"></div></div>
+
+        <p>Wednesday</p>
+        <div class="week"><div class="fill" style="width:90%"></div></div>
+
+        <p>Thursday</p>
+        <div class="week"><div class="fill" style="width:70%"></div></div>
+
+        <p>Friday</p>
+        <div class="week"><div class="fill" style="width:50%"></div></div>
+
+    </section>
+
+
+    <!-- Quotes -->
+
+    <section class="card">
+
+        <h2>Quote of the Day</h2>
+
+        <p id="quote"></p>
+
+    </section>
+
+
+    <!-- Theme -->
+
+    <section class="card">
+
+        <h2>Theme</h2>
+
+        <button onclick="toggleTheme()">
+            Toggle Dark / Light
+        </button>
+
+    </section>
+
+
+    <!-- Settings -->
+
+    <section class="card">
+
+        <h2>Settings</h2>
+
+        <button onclick="clearData()">
+            Reset Everything
+        </button>
+
+    </section>
+
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
